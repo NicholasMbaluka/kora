@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kora Noir — Order Hoodie</title>
+    <meta name="description" content="Kora Noir Black Hoodie — limited first release. Order now for KES 4,500." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand">
+          <div class="logo">KORA<span class="noir"> NOIR</span></div>
+          <div class="tagline">Style Meets Ambition</div>
+        </div>
+        <nav class="socials">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">🌙</button>
+          <a href="#instagram" aria-label="Instagram">Instagram</a>
+          <a href="#whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+        <section class="carousel container" id="product-carousel">
+          <h2 class="carousel-title">Explore Our Collection</h2>
+          <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-item">
+              <img src="assets/hoodie1.jpg" alt="Kora Noir Black Hoodie" />
+              <div class="carousel-caption">Black Hoodie</div>
+            </div>
+            <div class="carousel-item">
+              <img src="assets/hoodie2.jpg" alt="Kora Noir Grey Hoodie" />
+              <div class="carousel-caption">Grey Hoodie</div>
+            </div>
+            <div class="carousel-item">
+              <img src="assets/hoodie3.jpg" alt="Kora Noir Limited Edition" />
+              <div class="carousel-caption">Limited Edition</div>
+            </div>
+          </div>
+          <button class="carousel-btn left" id="carouselLeft" aria-label="Previous">&#8592;</button>
+          <button class="carousel-btn right" id="carouselRight" aria-label="Next">&#8594;</button>
+        </section>
+        <section class="hero container">
+        <div class="hero-media">
+          <img id="heroImg" src="assets/hero.jpg" alt="Kora Noir Black Hoodie" onerror="this.onerror=null;this.src='https://placehold.co/700x700/000000/ffffff?text=Kora+Noir+Hoodie';" />
+        </div>
+
+        <div class="hero-copy">
+          <h1 class="product-name">Kora Noir Black Hoodie</h1>
+          <div class="price">KES <strong>4,500</strong></div>
+
+          <ul class="features">
+            <li>Premium heavyweight cotton</li>
+            <li>Tailored fit</li>
+            <li>Limited first release</li>
+          </ul>
+
+          <p class="scarcity"><strong id="remainingTotal">30</strong> pieces — <strong>Orders close in 7 days</strong></p>
+
+          <button class="btn primary" id="showOrderFormBtn" type="button">Order Now →</button>
+        </div>
+      </section>
+
+      <section id="order-form" class="order container" aria-labelledby="order-heading" style="display:none;">
+        <h2 id="order-heading">Order — Fill &amp; submit</h2>
+
+        <form id="checkoutForm" class="form" autocomplete="off">
+          <label class="field">
+            <span>Full name</span>
+            <input name="name" id="name" type="text" required placeholder="e.g. Asha Otieno" />
+          </label>
+
+          <label class="field">
+            <span>Phone (M-Pesa)</span>
+            <input name="phone" id="phone" type="tel" required placeholder="+2547XXXXXXXX" pattern="\+?\d{9,15}" />
+          </label>
+
+          <label class="field">
+            <span>Size</span>
+            <select name="size" id="size" required>
+              <option value="S">S</option>
+              <option value="M" selected>M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>City</span>
+            <input name="city" id="city" type="text" required placeholder="Nairobi" />
+          </label>
+
+          <label class="field deposit">
+            <input id="depositPaid" name="depositPaid" type="checkbox" />
+            <span>Deposit paid</span>
+          </label>
+
+          <label class="field deposit-amount">
+            <span>Deposit amount (KES)</span>
+            <input id="depositAmount" name="depositAmount" type="number" min="0" step="1" value="0" disabled />
+          </label>
+
+          <div class="form-actions">
+            <button id="submitBtn" class="btn primary" type="submit">Submit order</button>
+            <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+
+        <div class="stock-breakdown">
+          <h3>Stock remaining by size</h3>
+          <ul id="stockList">
+            <li>S: <span data-size="S">8</span></li>
+            <li>M: <span data-size="M">8</span></li>
+            <li>L: <span data-size="L">8</span></li>
+            <li>XL: <span data-size="XL">6</span></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Kora Noir</strong>
+          <div class="tagline small">Style Meets Ambition</div>
+        </div>
+        <div class="links">
+          <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="copyright">© Kora Noir</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
